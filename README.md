@@ -1,6 +1,5 @@
 # Internet Path Analysis using RIPE Atlas Traceroute  
-****Group 5 – Foundations of Networked Systems (WS2025)**  
-University of Vienna**
+  University of Vienna**
 
 
 ---
