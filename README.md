@@ -127,9 +127,9 @@ The following analyses were implemented in Kibana:
 
 **Authors**
 
-Group 5 – University of Vienna  
-Ali Akbar Mohammadi (a12249534@unet.univie.ac.at)  
-Muhammad Ijaz Hussain (a12349082@unet.univie.ac.at)
+University of Vienna  
+Sina  (a12249534@unet.univie.ac.at)  
+
 
 
 **Acknowledgments**
